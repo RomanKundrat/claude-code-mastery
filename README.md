@@ -28,7 +28,8 @@ kit/           ⭐ firemní implementační kit — to, co si odneseš do každ�
   skills/  agents/  hooks/  mcp/   znovupoužitelné stavební bloky
   playbook/             audit, workflow, bezpečnost, rollout, politika, ROI
   bootstrap/            skript, který kit nainstaluje do libovolného repa
-notes/         tvoje taháky a poznámky (cheatsheet, prompting, mcp…)
+study/         učební pomůcka k opakování — tahák + shrnutí a otázky ke každému úkolu
+notes/         tvoje vlastní poznámky a experimenty
 journal/       deník: denní zápisy, metriky, retra
 .claude/       nastavení a skills tohoto repa (/next-task, /done)
 PROGRESS.md    přehled plnění
@@ -38,10 +39,13 @@ Proč dvě větve práce: **playground** je místo, kde se učíš a děláš ch
 
 ## Jak pracovat (denní rytmus, ~60–90 min)
 
-1. `claude` v kořeni repa → `/next-task` — Claude najde další nesplněný úkol, vysvětlí ho a navrhne postup.
-2. Uděláš úkol. **Řídíš ty, píše Claude** — tvoje role je zadávat, ověřovat, opravovat směr.
-3. `/done` — zaškrtne úkol, aktualizuje `PROGRESS.md`, připraví zápis do `journal/`.
-4. Commit (`git commit` — zprávu ti napíše Claude, ty ji schválíš).
+1. `claude` v kořeni repa → `/next-task` — Claude najde další úkol a shrne, co se v lekci bude dělat.
+2. Pak tě vede **krok za krokem**: jeden krok, ty ho uděláš a napíšeš výsledek, Claude zkontroluje a dá další.
+3. Na konci lekce zapíše shrnutí do učební pomůcky `study/` (tahák, postup, pasti, opakovací otázky).
+4. `/done` — zaškrtne úkol, aktualizuje `PROGRESS.md`, připraví zápis do `journal/`.
+5. Commit (`git commit` — zprávu ti napíše Claude, ty ji schválíš).
+
+**Opakování:** před každým novým modulem projdi `study/` předchozího modulu a odpověz na otázky.
 
 Úkoly označené **🏢** jsou firemní: governance, bezpečnost, náklady, školení. Ty tě odlišují od „umím prompt“ k „umím to zavést“.
 
