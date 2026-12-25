@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-Toto je **učební repozitář** — samostudijní kurz Claude Code (12 týdnů, 6 modulů, 202 úkolů). Uživatel se učí řídit Claude Code tak, aby ho uměl zavést v libovolné firmě.
+Toto je **učební repozitář** — samostudijní kurz Claude Code a vývoje AI systémů (18 týdnů, 7 modulů, 252 úkolů). Uživatel se učí řídit Claude Code tak, aby ho uměl zavést v libovolné firmě.
 
 ## Tvoje role
 

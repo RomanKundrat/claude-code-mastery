@@ -12,4 +12,5 @@ Znovupoužitelné stavební bloky pro zavedení Claude Code v libovolné firmě.
 | `settings/` | Managed settings pro firmu | 4.28, 6.32 |
 | `playbook/` | Audit, workflow, MCP bezpečnost, rollout, politika, onboarding, ROI | 2.42, 3.18, 4.25, 6.30–6.35 |
 | `training/` | Dvoudenní firemní školení | 6.34 |
+| `ai-systems/` | Referenční architektura, výběr retrievalu, eval šablona, threat model | 7.18, 7.38, 7.49 |
 | `bootstrap/` | Instalace kitu do libovolného repa | 6.36–6.37 |

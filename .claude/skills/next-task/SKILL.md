@@ -9,7 +9,7 @@ Lekce = jeden úkol. Uživatel se učí, takže **ty instruuješ a on dělá** �
 
 ## 1. Najdi úkol
 
-Projdi `course/01-*.md` až `course/06-*.md` v pořadí a najdi první `- [ ] **N.NN**`. Když `$ARGUMENTS` obsahuje číslo úkolu, vezmi ten. Přečti z modulu **Cíl** a sekci, do které úkol patří.
+Projdi `course/01-*.md` až `course/07-*.md` v pořadí a najdi první `- [ ] **N.NN**`. Když `$ARGUMENTS` obsahuje číslo úkolu, vezmi ten. Přečti z modulu **Cíl** a sekci, do které úkol patří.
 
 ## 2. Souhrn lekce (jedna zpráva, pak čekej)
 
